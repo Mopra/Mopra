@@ -1,6 +1,6 @@
 # Hi, I'm Morten
 
-I run **Pradsgaard Labs**, a small software studio in Denmark. I like building small tools that do one thing really well.
+**Pradsgaard Labs** is my independent lab: where I have fun, learn and try to disrupt things, especially with AI. I like building small tools that do one thing really well.
 
 ## What I'm building
 
