@@ -1,6 +1,6 @@
 # Hi, I'm Morten
 
-By day I am CTO at [OptiPeople](https://optipeople.dk), where we help factories cut energy use and run more efficiently.
+By day I am CTO at [OptiPeople](https://optipeople.com): a modular MES and IoT platform that lets factories run manufacturing and operations on live data.
 
 **Pradsgaard Labs** is my independent lab: where I have fun, learn and try to disrupt things, especially with AI. I like building small tools that do one thing really well.
 
